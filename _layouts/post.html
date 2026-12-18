@@ -1,0 +1,52 @@
+---
+layout: default
+---
+
+<div class="container">
+
+  <article>
+
+    <header class="mb-4">
+      <h1>{{ page.title }}</h1>
+
+      <div class="text-muted">
+        {{ page.date | date: "%-d %B %Y" }}
+      </div>
+    </header>
+
+    {% if page.images %}
+      <div class="row g-3 mb-4">
+
+        {% for image in page.images %}
+          <div class="col-md-6">
+
+            <figure class="mb-0">
+              <div class="report-photo mb-0">
+
+                <img
+                  src="{{ page.images_path | append: '/' | append: image.file | relative_url }}"
+                  class="img-fluid rounded {{ image.position | default: 'center' }} {{ image.zoom | default: 'zoom-100' }}"
+                  alt="{{ image.caption | default: page.title }}">
+              </div>
+
+              <!-- {% if image.caption %}
+                <figcaption class="text-muted small mt-2">
+                  {{ image.caption }}
+                </figcaption>
+              {% endif %} -->
+
+            </figure>
+          </div>
+
+        {% endfor %}
+
+      </div>
+    {% endif %}
+
+    <div class="post-content">
+      {{ content }}
+    </div>
+
+  </article>
+
+</div>
