@@ -1,17 +1,35 @@
 ---
 layout: default
-title: Posts
+title: Volunteer conservation in Cassiobury Park
 ---
 
-<div class="container">
-
-  <div class="mb-5">
-    <p class="">
-      Twice a month <a href='https://friendsofcassioburypark.org.uk/' target='_blank'>Friends of Cassiobury Park</a> organises conservation work sessions in the park. One session in the month is led by Herts & Middlesex Wildlife Trust and typically involves meadow management, while the second session is led by a Friends of Cassiobury Park volunteer and involves maintaining the wetlands nature reserve.
-    </p>
+<section class="hero">
+  <div class="container">
+    <div class="hero-content">
+      <h1>Conservation<br>in Cassiobury Park</h1>
+      <p class="hero-lead">
+        <a class="hero-link" href="https://friendsofcassioburypark.org.uk/" target="_blank" rel="noopener">
+          Friends of Cassiobury Park
+        </a>
+        (FoCP) typically organises 2 volunteer conservation sessions each month. Herts &amp; Middlesex Wildlife Trust leads a meadow-management session. A FoCP volunteer leads a session in the wetlands nature reserve.
+        New volunteers are welcomed warmly. Visit the <a class="hero-link" href="https://friendsofcassioburypark.org.uk/" target="_blank" rel="noopener">FoCP</a> site to see how to join.
+      </p>
+      <p class="hero-note">
+        This is my personal site, sharing my experiences volunteering with FoCP. I hope it gives an idea of what the mornings involve and encourages others to join in.
+      </p>
+      <!-- <div class="hero-actions">
+        <a class="button button-primary" href="#recent-work">Recent activity</a>
+      </div> -->
+    </div>
   </div>
+</section>
 
-  <h2 class="mb-4">Recent Activity</h2>
+<div class="container activity-section" id="recent-work">
+  <div class="section-heading">
+    <div>
+      <h2>Recent activity</h2>
+    </div>
+  </div>
 
   <div class="row g-4">
 
