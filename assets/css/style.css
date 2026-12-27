@@ -249,6 +249,10 @@ a:hover { color: var(--leaf); }
   transform: scale(1.5);
 }
 
+.report-photo img.zoom-200 {
+  transform: scale(2);
+}
+
 .report-photo img.top {
   object-position: center top;
 }
